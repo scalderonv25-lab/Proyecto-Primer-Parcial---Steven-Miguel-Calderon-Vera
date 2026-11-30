@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A0E12"/>
+      <stop offset="55%" stop-color="#111921"/>
+      <stop offset="100%" stop-color="#071A1C"/>
+    </linearGradient>
+    <linearGradient id="tealGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00D2BE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00D2BE" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#00D2BE" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6E7885"/>
+      <stop offset="50%" stop-color="#E5E9EC"/>
+      <stop offset="100%" stop-color="#8A94A0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="500" fill="url(#bg)"/>
+  <!-- Track speed lines -->
+  <g stroke="#00D2BE" stroke-opacity="0.18" stroke-width="2">
+    <line x1="0" y1="360" x2="1200" y2="360"/>
+    <line x1="80" y1="390" x2="1120" y2="390"/>
+    <line x1="200" y1="420" x2="1000" y2="420"/>
+  </g>
+  <path d="M0 320 Q400 290 780 315 T1200 280" fill="none" stroke="url(#tealGlow)" stroke-width="3"/>
+  <path d="M0 340 Q450 310 820 335 T1200 305" fill="none" stroke="#C8D0D8" stroke-opacity="0.25" stroke-width="1.5"/>
+  <!-- Stylized F1 Silver Arrow silhouette -->
+  <g transform="translate(170,190)">
+    <!-- Rear wing -->
+    <polygon points="60,40 125,40 135,115 80,115" fill="#1B222A" stroke="#00D2BE" stroke-width="2.5"/>
+    <!-- Body / Engine cover -->
+    <path d="M125,95 L290,65 L440,78 L610,98 L810,122 L845,134 L820,144 L110,144 Z" fill="url(#silver)"/>
+    <!-- Petronas Teal aero stripe -->
+    <path d="M150,118 L430,104 L680,122 L815,135 L780,139 L145,132 Z" fill="#00D2BE"/>
+    <!-- Halo & cockpit -->
+    <path d="M360,72 Q420,42 485,78" fill="none" stroke="#0A0E12" stroke-width="8" stroke-linecap="round"/>
+    <path d="M365,72 Q420,45 480,78" fill="none" stroke="#00D2BE" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Front wing -->
+    <polygon points="750,136 880,126 890,145 750,148" fill="#1B222A" stroke="#00D2BE" stroke-width="2"/>
+    <!-- Rear wheel -->
+    <circle cx="205" cy="142" r="46" fill="#0A0E12" stroke="#2D3640" stroke-width="6"/>
+    <circle cx="205" cy="142" r="24" fill="#1A2129" stroke="#00D2BE" stroke-width="3"/>
+    <circle cx="205" cy="142" r="7" fill="#E5E9EC"/>
+    <!-- Front wheel -->
+    <circle cx="710" cy="144" r="44" fill="#0A0E12" stroke="#2D3640" stroke-width="6"/>
+    <circle cx="710" cy="144" r="22" fill="#1A2129" stroke="#00D2BE" stroke-width="3"/>
+    <circle cx="710" cy="144" r="7" fill="#E5E9EC"/>
+  </g>
+</svg>

@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modelos &amp; Flota | SilverArrow Motorsport</title>
+    <link rel="preload" href="css/normalize.css" as="style" />
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="preload" href="css/styles.css" as="style" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Krub:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header-principal">
+      <div class="contenedor header-contenido">
+        <h1 class="titulo">SilverArrow <span>AMG Motorsport</span></h1>
+        <button
+          id="btn-tema"
+          class="boton-tema"
+          type="button"
+          aria-label="Cambiar tema visual"
+        >
+          Modo Claro
+        </button>
+      </div>
+    </header>
+
+    <div class="nav-bg">
+      <nav class="navegacion-principal contenedor" aria-label="Navegación principal">
+        <button
+          id="btn-menu"
+          class="menu-hamburguesa"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-enlaces"
+        >
+          ☰ Menú
+        </button>
+        <div id="menu-enlaces" class="enlaces-nav">
+          <a href="index.html">Inicio</a>
+          <a href="modelos.html" class="activo">Modelos &amp; Flota</a>
+          <a href="ingenieria.html">Ingeniería &amp; Telemetría</a>
+          <a href="index.html#contacto">Contacto</a>
+        </div>
+      </nav>
+    </div>
+
+    <main class="sombra contenedor">
+      <section aria-labelledby="titulo-flota">
+        <h2 id="titulo-flota">Flota de Competición y Calle</h2>
+        <p class="intro-seccion">
+          Filtra por categoría para explorar la arquitectura motriz, potencia
+          combinada y cifras de aceleración de cada vehículo.
+        </p>
+
+        <div class="filtros-modelos" role="group" aria-label="Filtrar modelos por categoría">
+          <button class="boton-filtro activo" type="button" data-categoria="todos">
+            Todos
+          </button>
+          <button class="boton-filtro" type="button" data-categoria="f1">
+            Fórmula 1
+          </button>
+          <button class="boton-filtro" type="button" data-categoria="gt">
+            GT Circuito
+          </button>
+          <button class="boton-filtro" type="button" data-categoria="hypercar">
+            Hypercar
+          </button>
+        </div>
+
+        <div class="grid-modelos">
+          <article class="tarjeta-modelo" data-categoria="f1">
+            <img src="images/hero-f1.svg" alt="Monoplaza SilverArrow W15" />
+            <div class="tarjeta-contenido">
+              <span class="etiqueta">Fórmula 1</span>
+              <h3>SilverArrow W15 E-Performance</h3>
+              <p>
+                Monoplaza de efecto suelo con unidad de potencia V6 Turbo
+                Híbrida de 1.6L y sistema de recuperación de energía ERS.
+              </p>
+              <ul class="specs-lista">
+                <li><strong>Potencia:</strong> ~1,000 HP</li>
+                <li><strong>0-100 km/h:</strong> 2.4 segundos</li>
+                <li><strong>Peso mínimo:</strong> 798 kg</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="tarjeta-modelo" data-categoria="gt">
+            <img src="images/slide-gt.svg" alt="Coupé GT Black Series" />
+            <div class="tarjeta-contenido">
+              <span class="etiqueta">GT Circuito</span>
+              <h3>GT Black Series Track</h3>
+              <p>
+                Motor V8 Biturbo de 4.0L ensamblado a mano bajo la filosofía
+                "Un hombre, un motor", con suspensión coil-over ajustable.
+              </p>
+              <ul class="specs-lista">
+                <li><strong>Potencia:</strong> 730 HP</li>
+                <li><strong>0-100 km/h:</strong> 3.2 segundos</li>
+                <li><strong>Velocidad máx:</strong> 325 km/h</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="tarjeta-modelo" data-categoria="hypercar">
+            <img src="images/slide-hyper.svg" alt="Hypercar Project One" />
+            <div class="tarjeta-contenido">
+              <span class="etiqueta">Hypercar</span>
+              <h3>Project One E-Performance</h3>
+              <p>
+                Híbrido enchufable con cuatro motores eléctricos y propulsor V6
+                derivado de la máxima categoría del automovilismo.
+              </p>
+              <ul class="specs-lista">
+                <li><strong>Potencia:</strong> 1,063 HP</li>
+                <li><strong>0-200 km/h:</strong> 7.0 segundos</li>
+                <li><strong>Velocidad máx:</strong> 352 km/h</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        Todos los derechos reservados &copy; 2026 | SilverArrow AMG Motorsport
+        (Proyecto DAW 1P)
+      </p>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+  </body>
+</html>

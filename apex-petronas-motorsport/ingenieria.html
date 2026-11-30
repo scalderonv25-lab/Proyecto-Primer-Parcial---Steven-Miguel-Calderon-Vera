@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ingeniería &amp; Telemetría | SilverArrow Motorsport</title>
+    <link rel="preload" href="css/normalize.css" as="style" />
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="preload" href="css/styles.css" as="style" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Krub:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header-principal">
+      <div class="contenedor header-contenido">
+        <h1 class="titulo">SilverArrow <span>AMG Motorsport</span></h1>
+        <button
+          id="btn-tema"
+          class="boton-tema"
+          type="button"
+          aria-label="Cambiar tema visual"
+        >
+          Modo Claro
+        </button>
+      </div>
+    </header>
+
+    <div class="nav-bg">
+      <nav
+        class="navegacion-principal contenedor"
+        aria-label="Navegación principal"
+      >
+        <button
+          id="btn-menu"
+          class="menu-hamburguesa"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-enlaces"
+        >
+          ☰ Menú
+        </button>
+        <div id="menu-enlaces" class="enlaces-nav">
+          <a href="index.html">Inicio</a>
+          <a href="modelos.html">Modelos &amp; Flota</a>
+          <a href="ingenieria.html" class="activo"
+            >Ingeniería &amp; Telemetría</a
+          >
+          <a href="index.html#contacto">Contacto</a>
+        </div>
+      </nav>
+    </div>
+
+    <main class="sombra contenedor">
+      <section aria-labelledby="titulo-comparativa">
+        <h2 id="titulo-comparativa">Comparativa Técnica de Propulsión</h2>
+        <p class="intro-seccion">
+          Resumen de arquitectura energética y desempeño en circuito entre
+          nuestras tres divisiones.
+        </p>
+
+        <div class="tabla-responsive">
+          <table class="tabla-specs">
+            <thead>
+              <tr>
+                <th>Modelo</th>
+                <th>Arquitectura</th>
+                <th>Régimen Máximo</th>
+                <th>Frenado</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>SilverArrow W15</td>
+                <td>V6 1.6L Turbo + ERS Dual</td>
+                <td>15,000 RPM</td>
+                <td>Carbono-Carbono</td>
+              </tr>
+              <tr>
+                <td>GT Black Series</td>
+                <td>V8 4.0L Biturbo</td>
+                <td>7,200 RPM</td>
+                <td>Carbocerámicos 402 mm</td>
+              </tr>
+              <tr>
+                <td>Project One</td>
+                <td>V6 1.6L + 4 Motores Eléctricos</td>
+                <td>11,000 RPM</td>
+                <td>Carbocerámicos + Regenerativo</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="seccion-acordeon" aria-labelledby="titulo-acordeon">
+        <h2 id="titulo-acordeon">Preguntas Técnicas</h2>
+        <div class="acordeon">
+          <article class="acordeon-item">
+            <button class="acordeon-titulo" type="button" aria-expanded="false">
+              ¿Cómo funciona el sistema híbrido MGU-K y MGU-H?
+              <span class="acordeon-icono">+</span>
+            </button>
+            <div class="acordeon-contenido">
+              <p>
+                El MGU-K recupera energía cinética durante la frenada para
+                asistir al cigüeñal con potencia eléctrica adicional, mientras
+                que el MGU-H aprovecha los gases de escape para mantener el
+                turbocompresor girando sin retraso (turbo lag).
+              </p>
+            </div>
+          </article>
+
+          <article class="acordeon-item">
+            <button class="acordeon-titulo" type="button" aria-expanded="false">
+              ¿Qué papel cumple la paleta Petronas Teal en el diseño?
+              <span class="acordeon-icono">+</span>
+            </button>
+            <div class="acordeon-contenido">
+              <p>
+                Además de representar la identidad visual de la escudería, las
+                líneas en turquesa (#00D2BE) sobre negro carbón y plata destacan
+                los canales aerodinámicos principales y el flujo del aire desde
+                el alerón delantero hasta el difusor trasero.
+              </p>
+            </div>
+          </article>
+
+          <article class="acordeon-item">
+            <button class="acordeon-titulo" type="button" aria-expanded="false">
+              ¿Qué datos mide la telemetría en tiempo real?
+              <span class="acordeon-icono">+</span>
+            </button>
+            <div class="acordeon-contenido">
+              <p>
+                Registra presión y temperatura interna de los neumáticos, carga
+                aerodinámica en cada eje, estado de la batería de alto voltaje,
+                ángulos de dirección y consumo de combustible por sector.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        Todos los derechos reservados &copy; 2026 | SilverArrow AMG Motorsport
+        (Proyecto DAW 1P)
+      </p>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+  </body>
+</html>

@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SilverArrow Motorsport | Ingeniería Automotriz</title>
+    <link rel="preload" href="css/normalize.css" as="style" />
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="preload" href="css/styles.css" as="style" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Krub:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header-principal">
+      <div class="contenedor header-contenido">
+        <h1 class="titulo">SilverArrow <span>AMG Motorsport</span></h1>
+        <button
+          id="btn-tema"
+          class="boton-tema"
+          type="button"
+          aria-label="Cambiar tema visual"
+        >
+          Modo Claro
+        </button>
+      </div>
+    </header>
+
+    <div class="nav-bg">
+      <nav class="navegacion-principal contenedor" aria-label="Navegación principal">
+        <button
+          id="btn-menu"
+          class="menu-hamburguesa"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-enlaces"
+        >
+          ☰ Menú
+        </button>
+        <div id="menu-enlaces" class="enlaces-nav">
+          <a href="index.html" class="activo">Inicio</a>
+          <a href="modelos.html">Modelos &amp; Flota</a>
+          <a href="ingenieria.html">Ingeniería &amp; Telemetría</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+      </nav>
+    </div>
+
+    <section class="hero">
+      <div class="contenido-hero">
+        <h2 id="encabezado" class="titulo-hero">
+          Precisión Alemana y <span>Rendimiento Híbrido</span>
+        </h2>
+        <p>
+          Ingeniería automotriz de alta competición inspirada en la era de las
+          Flechas Plateadas: aerodinámica activa, propulsión híbrida y telemetría
+          en tiempo real.
+        </p>
+        <div class="ubicacion">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="28"
+            height="28"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#00D2BE"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M12 21s-6 -5.686 -6 -10a6 6 0 1 1 12 0c0 4.314 -6 10 -6 10z" />
+            <circle cx="12" cy="11" r="2.5" />
+          </svg>
+          <p>Guayaquil, Ecuador // División Motorsport</p>
+        </div>
+        <a class="boton" href="#contacto">Solicitar Prueba en Pista</a>
+      </div>
+    </section>
+
+    <main class="sombra contenedor">
+      <section aria-labelledby="titulo-pilares">
+        <h2 id="titulo-pilares">Pilares de Competición</h2>
+        <div class="pilares">
+          <article class="pilar">
+            <h3>Unidad de Potencia</h3>
+            <div class="iconos">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="34"
+                height="34"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#0A0E12"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M13 2l-9 12h7l-1 8l9 -12h-7z" />
+              </svg>
+            </div>
+            <p>
+              Motores V6 y V8 Biturbo asistidos por sistemas MGU-K y MGU-H para
+              entrega inmediata de par y máxima eficiencia térmica.
+            </p>
+          </article>
+
+          <article class="pilar">
+            <h3>Aerodinámica Activa</h3>
+            <div class="iconos">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="34"
+                height="34"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#0A0E12"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M3 8h13a3 3 0 1 0 -3 -3" />
+                <path d="M3 12h16a3 3 0 1 1 -3 3" />
+                <path d="M3 16h9a3 3 0 1 1 -3 3" />
+              </svg>
+            </div>
+            <p>
+              Alerones con sistema DRS, suelo con efecto venturi y canalización
+              de flujo diseñada en túnel de viento digital (CFD).
+            </p>
+          </article>
+
+          <article class="pilar">
+            <h3>Chasis de Carbono</h3>
+            <div class="iconos">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="34"
+                height="34"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#0A0E12"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polygon points="12 2 20 7 20 17 12 22 4 17 4 7" />
+                <line x1="12" y1="2" x2="12" y2="22" />
+              </svg>
+            </div>
+            <p>
+              Monocasco ultraligero en fibra de carbono que combina rigidez
+              torsional extrema con protección integral para el piloto.
+            </p>
+          </article>
+
+          <article class="pilar">
+            <h3>Telemetría en Vivo</h3>
+            <div class="iconos">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="34"
+                height="34"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#0A0E12"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polyline points="3 12 7 12 10 5 14 19 17 12 21 12" />
+              </svg>
+            </div>
+            <p>
+              Más de 300 sensores analizando temperatura de neumáticos, desgaste
+              de frenos carbocerámicos y carga aerodinámica por vuelta.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="seccion-galeria" aria-labelledby="titulo-galeria">
+        <h2 id="titulo-galeria">Galería de Pista &amp; Desarrollo</h2>
+        <div class="slideshow-contenedor">
+          <article class="slide activo">
+            <img
+              src="images/hero-f1.svg"
+              alt="Monoplaza SilverArrow W-Series en pista"
+            />
+            <div class="slide-caption">
+              <h3>SilverArrow W15 E-Performance</h3>
+              <p>Monoplaza híbrido de efecto suelo con chasis de fibra de carbono.</p>
+            </div>
+          </article>
+
+          <article class="slide">
+            <img
+              src="images/slide-gt.svg"
+              alt="Coupé GT Black Series en configuración de circuito"
+            />
+            <div class="slide-caption">
+              <h3>GT Black Series Track Edition</h3>
+              <p>V8 Biturbo de cigüeñal plano y alerón trasero biplano ajustable.</p>
+            </div>
+          </article>
+
+          <article class="slide">
+            <img
+              src="images/slide-hyper.svg"
+              alt="Hypercar Project One híbrido enchufable"
+            />
+            <div class="slide-caption">
+              <h3>Hypercar Project One</h3>
+              <p>Tecnología directa de Fórmula 1 homologada para carretera.</p>
+            </div>
+          </article>
+
+          <article class="slide">
+            <img
+              src="images/slide-aero.svg"
+              alt="Gráfica de curvas aerodinámicas y telemetría CFD"
+            />
+            <div class="slide-caption">
+              <h3>Laboratorio de Telemetría CFD</h3>
+              <p>Optimización de carga aerodinámica y balance de frenado.</p>
+            </div>
+          </article>
+
+          <button
+            id="prev-slide"
+            class="slide-btn prev"
+            type="button"
+            aria-label="Diapositiva anterior"
+          >
+            &#10094;
+          </button>
+          <button
+            id="next-slide"
+            class="slide-btn next"
+            type="button"
+            aria-label="Siguiente diapositiva"
+          >
+            &#10095;
+          </button>
+        </div>
+
+        <div class="indicadores-slide" aria-label="Indicadores de galería">
+          <button class="dot activo" type="button" data-slide="0" aria-label="Slide 1"></button>
+          <button class="dot" type="button" data-slide="1" aria-label="Slide 2"></button>
+          <button class="dot" type="button" data-slide="2" aria-label="Slide 3"></button>
+          <button class="dot" type="button" data-slide="3" aria-label="Slide 4"></button>
+        </div>
+      </section>
+
+      <section id="contacto" aria-labelledby="titulo-contacto">
+        <h2 id="titulo-contacto">Contacto &amp; Track Day</h2>
+        <form class="formulario" novalidate>
+          <fieldset>
+            <legend>Reserva tu experiencia en pista</legend>
+            <div class="contenedor-campos">
+              <div class="campo">
+                <label for="nombre">Nombre completo</label>
+                <input
+                  id="nombre"
+                  class="input-text"
+                  type="text"
+                  placeholder="Ej. Carlos Mendoza"
+                />
+              </div>
+              <div class="campo">
+                <label for="email">Correo electrónico</label>
+                <input
+                  id="email"
+                  class="input-text"
+                  type="email"
+                  placeholder="correo@ejemplo.com"
+                />
+              </div>
+              <div class="campo">
+                <label for="telefono">Teléfono</label>
+                <input
+                  id="telefono"
+                  class="input-text"
+                  type="tel"
+                  placeholder="Ej. 0991234567"
+                />
+              </div>
+              <div class="campo">
+                <label for="modelo">Vehículo de interés</label>
+                <select id="modelo" class="input-text">
+                  <option value="">-- Selecciona un modelo --</option>
+                  <option value="W15 E-Performance">SilverArrow W15 (F1)</option>
+                  <option value="GT Black Series">GT Black Series</option>
+                  <option value="Project One">Hypercar Project One</option>
+                </select>
+              </div>
+              <div class="campo campo-completo">
+                <label for="mensaje">Mensaje o consulta técnica</label>
+                <textarea
+                  id="mensaje"
+                  class="input-text"
+                  placeholder="Cuéntanos sobre la prueba o asesoría que necesitas"
+                ></textarea>
+              </div>
+            </div>
+            <div class="enviar">
+              <input class="boton" type="submit" value="Enviar Solicitud" />
+            </div>
+          </fieldset>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        Todos los derechos reservados &copy; 2026 | SilverArrow AMG Motorsport
+        (Proyecto DAW 1P)
+      </p>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+  </body>
+</html>
